@@ -2,7 +2,7 @@
 // sans connexion. tools/publier_web.py remplace VERSION et FICHIERS à chaque publication.
 'use strict';
 
-const VERSION = "a4be118b9985";
+const VERSION = "bbf4704a10f4";
 const FICHIERS = [
   "./",
   "assets/AssetManifest.bin",
